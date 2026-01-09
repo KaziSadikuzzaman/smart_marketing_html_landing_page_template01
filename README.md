@@ -1,0 +1,2 @@
+# smart_marketing_html_landing_page_template01
+smart_marketing_html_landing_page_template
